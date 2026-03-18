@@ -1,0 +1,36 @@
+# ─── macOS ────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# ─── Editors ──────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# ─── Node (if tooling is added later) ─────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+
+# ─── Env / secrets ────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── OS misc ──────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
